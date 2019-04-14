@@ -1,9 +1,20 @@
-There is a pool of various cards and other hardware that is available for project use by remote access or physical sharing. Ask promovicz if you have a project that requires any of the following.
+There is a pool of various cards and other hardware that is available for project use by remote access or physical sharing. Ask promovicz if you have a development project that requires any of the following.
 
 ## JavaCard cards
 
 * ACS ACOSJ
-* NXP JCOP J3D081
+* Feitian JavaCOS A22 DI 150k
+* Feitian JavaCOS A40 DI 64k
+* Gemalto IDcore 10
+* Gemalto IDclassic 230
+* Gi-De SCE 3.2 DI 72k
+* Gi-De SCE 3.2 DI 144k
+* Gi-De SCE 7.0 USB
+* NXP JCOP J2A081 DI
+* NXP JCOP J2E145 ??
+* NXP JCOP J3A040 CL
+* NXP JCOP J3D081 DI
+* NXP JCOP J3H145 TI
 
 ## Contact readers
 
