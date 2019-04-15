@@ -10,11 +10,12 @@ There is a pool of various cards and other hardware that is available for projec
 * Gi-De SCE 3.2 DI 72k
 * Gi-De SCE 3.2 DI 144k
 * Gi-De SCE 7.0 USB
-* NXP JCOP J2A081 DI
-* NXP JCOP J2E145 ??
-* NXP JCOP J3A040 CL
-* NXP JCOP J3D081 DI
-* NXP JCOP J3H145 TI
+* NXP JCOP J2A081
+* NXP JCOP J2E145
+* NXP JCOP J3A040
+* NXP JCOP J3A080
+* NXP JCOP J3D081
+* NXP JCOP J3H145
 
 ## Contact readers
 
