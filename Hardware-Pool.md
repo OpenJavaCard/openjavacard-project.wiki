@@ -18,6 +18,7 @@ Note that the precise specification of these cards often varies. Card distributo
 * NXP JCOP J3A080
 * NXP JCOP J3D081
 * NXP JCOP J3H145
+* sysmocom sysmoUSIM-SJS1
 
 ## Contact readers
 
