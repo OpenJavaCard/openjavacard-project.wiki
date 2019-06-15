@@ -1,5 +1,7 @@
 There is a pool of various cards and other hardware that is available for project use by remote access or physical sharing. Ask promovicz if you have a development project that requires any of the following.
 
+Note that the precise specification of these cards often varies. Card distributors are often imprecise about what they sell. This is something that we will just have to live with for now.
+
 ## JavaCard cards
 
 * ACS ACOSJ
