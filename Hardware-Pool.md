@@ -12,6 +12,7 @@ Note that the precise specification of these cards often varies. Card distributo
 * Gi-De SCE 3.2 DI 72k
 * Gi-De SCE 3.2 DI 144k
 * Gi-De SCE 7.0 USB
+* Infineon SLJ52GCA150
 * NXP JCOP J2A081
 * NXP JCOP J2E145
 * NXP JCOP J3A040
